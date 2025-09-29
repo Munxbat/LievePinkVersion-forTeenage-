@@ -1,0 +1,68 @@
+[
+  {
+    "title": "Lorem ipsum dolor sit amet",
+    "subTitle": "Lorem ipsum dolor sit amet",
+    "id": 1,
+    "image": "https://i.ibb.co/zZ2LQGC/blog-2.jpg",
+    "shortDescription": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "date": {
+      "month": "Jan",
+      "day": "01",
+      "year": "2025"
+    },
+    "authorName": "Lorem Ipsum",
+    "totalWatchCount": "0",
+    "totalCommentCount": "0",
+    "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "contentTwo": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "contentThree": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "titleTwo": "Lorem ipsum dolor sit amet",
+    "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "postList": [
+      { "title": "Lorem ipsum", "desc": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
+      { "title": "Lorem ipsum", "desc": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
+      { "title": "Lorem ipsum", "desc": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
+      { "title": "Lorem ipsum", "desc": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." }
+    ],
+    "discount": [
+      { "id": 1, "name": "Lorem ipsum" },
+      { "id": 2, "name": "Lorem ipsum" },
+      { "id": 3, "name": "Lorem ipsum" },
+      { "id": 4, "name": "Lorem ipsum" }
+    ],
+    "tags": [
+      { "id": 1, "name": "Lorem ipsum" },
+      { "id": 2, "name": "Lorem ipsum" },
+      { "id": 3, "name": "Lorem ipsum" },
+      { "id": 4, "name": "Lorem ipsum" },
+      { "id": 5, "name": "Lorem ipsum" },
+      { "id": 6, "name": "Lorem ipsum" }
+    ],
+    "comments": [
+      {
+        "id": 1,
+        "userName": "Lorem Ipsum",
+        "date": "01 Jan, 2025",
+        "time": "10:00",
+        "comment": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "reply": [
+          {
+            "id": 11,
+            "userName": "Lorem Ipsum",
+            "date": "01 Jan, 2025",
+            "time": "11:00",
+            "comment": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "userName": "Lorem Ipsum",
+        "date": "01 Jan, 2025",
+        "time": "12:00",
+        "comment": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "reply": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,115 @@
+{
+  "title": "Lorem ipsum dolor sit amet",
+  "subTitle": "Lorem ipsum dolor sit amet",
+  "id": "2323",
+  "image": "/assets/img/blog-img1.jpg",
+  "shortDescription": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+  "date": {
+    "month": "Jan",
+    "date": "01",
+    "year": "2025"
+  },
+  "authorName": "Lorem Ipsum",
+  "totalWatchCount": "0",
+  "totalCommentCount": "0",
+  "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+  "titleTwo": "Lorem ipsum dolor sit amet",
+  "contentTwo": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+  "quote": {
+    "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "author": "Lorem Ipsum"
+  },
+  "postList": [
+    {
+      "title": "Lorem ipsum",
+      "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    {
+      "title": "Lorem ipsum",
+      "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    {
+      "title": "Lorem ipsum",
+      "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    {
+      "title": "Lorem ipsum",
+      "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    }
+  ],
+  "discount": {
+    "productId": "123",
+    "thumb": "/assets/img/discount-bg4.jpg",
+    "silentText": "Lorem ipsum",
+    "title": "Lorem ipsum dolor sit amet",
+    "subTitle": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "attributes": [
+      {
+        "title": "Lorem ipsum",
+        "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      },
+      {
+        "title": "Lorem ipsum",
+        "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      },
+      {
+        "title": "Lorem ipsum",
+        "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      },
+      {
+        "title": "Lorem ipsum",
+        "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      },
+      {
+        "title": "Lorem ipsum",
+        "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      },
+      {
+        "title": "Lorem ipsum",
+        "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      },
+      {
+        "title": "Lorem ipsum",
+        "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      }
+    ]
+  },
+  "contentThree": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+  "tags": [
+    {
+      "title": "Lorem ipsum",
+      "categoryId": "123"
+    },
+    {
+      "title": "Lorem ipsum",
+      "categoryId": "124"
+    },
+    {
+      "title": "Lorem ipsum",
+      "categoryId": "125"
+    }
+  ],
+  "comments": [
+    {
+      "authorName": "Lorem Ipsum",
+      "date": "Jan 01, 2025",
+      "authorImage": "/assets/img/comment-author1.jpg",
+      "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "answers": [
+        {
+          "authorName": "Lorem Ipsum",
+          "date": "Jan 01, 2025",
+          "authorImage": "/assets/img/comment-author2.jpg",
+          "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+        }
+      ]
+    },
+    {
+      "authorName": "Lorem Ipsum",
+      "date": "Jan 01, 2025",
+      "authorImage": "/assets/img/comment-author3.jpg",
+      "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "answers": []
+    }
+  ]
+}
